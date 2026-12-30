@@ -120,7 +120,7 @@ int main(){
     head = NULL;
     tail = NULL; 
     insertatfront(10);
-    insertatfront(20);
+    insertatfront(20);                      
     insertatend(30);
     insertatend(40);
     display();
